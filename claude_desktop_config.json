@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ai-dev-assistant": {
+      "command": "node",
+      "args": [
+        "C:\\ai-dev-assistant-mcp\\dist\\index.js"
+      ],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ai-dev-assistant-mcp",
+  "version": "1.0.0",
+  "description": "A production-ready MCP Server that bridges Claude Desktop with your local Windows 10 development environment.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch"
+  },
+  "keywords": ["mcp", "claude", "ai-assistant", "developer-tools", "windows"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
