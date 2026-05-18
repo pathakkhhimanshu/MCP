@@ -33,12 +33,10 @@ logging.basicConfig(level=logging.INFO)
 mcp = FastMCP("ai-dev-assistant")
 
 # Register tools
-github_repo_reader = mcp.tool()(github_repo_reader)
-code_executor = mcp.tool()(code_executor)
-doc_search = mcp.tool()(doc_search)
-terminal_commander = mcp.tool()(terminal_commander)
-
-
+mcp.add_tool(github_repo_reader)
+mcp.add_tool(code_executor)
+mcp.add_tool(doc_search)
+mcp.add_tool(terminal_commander)
 
 def main() -> None:
     """Start the MCP server using the configured tool set."""
