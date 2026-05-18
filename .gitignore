@@ -1,3 +1,6 @@
 node_modules/  
 dist/
 AGENTS.MD
+__pycache__/
+*.py[cod]
+.pytest_cache/
