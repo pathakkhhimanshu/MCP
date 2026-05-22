@@ -1,9 +1,9 @@
 {
   "mcpServers": {
     "ai-dev-assistant": {
-      "command": "node",
+      "command": "python",
       "args": [
-        "C:\\ai-dev-assistant-mcp\\dist\\index.js"
+        "C:\\Users\\HP\\Downloads\\ai-dev-assistant-mcp_1\\ai-dev-assistant-mcp\\main.py"
       ],
       "env": {}
     }
